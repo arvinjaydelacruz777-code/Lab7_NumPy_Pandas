@@ -1,0 +1,13 @@
+SECOM STATISTICAL ROBUSTNESS & SENSITIVITY REPORT
+Student: DELA CRUZ (TUPM-26-1261)
+Random Seed: 261261 | Bootstrap Repetitions: 210
+Selected Features: Feature_521, Feature_345, Feature_107, Feature_420, Feature_384
+Largest Change in Mean Difference: 0.4808
+Features with Changed Difference Sign: [np.str_('Feature_345')]
+Features with Changed Ranking: [np.str_('Feature_420'), np.str_('Feature_384')]
+Reproducibility Verified: True
+
+Sensitivity Interpretation:
+- Available-case analysis uses only observed measurements, whereas median imputation preserves full group sizes.
+- Wide or zero-crossing 95% bootstrap confidence intervals indicate high sampling uncertainty due to the smaller Fail group (n=104).
+- Any rank or sign shifts across preprocessing strategies highlight features sensitive to missing-data assumptions.
